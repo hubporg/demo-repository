@@ -1,36 +1,10 @@
 {
-  "generated_at": "2026-11-29T06:37:35+08:00",
+  "generated_at": "2026-11-30T06:55:41+08:00",
   "window_days": 60,
-  "from": "2026-09-30",
-  "to": "2026-11-29",
+  "from": "2026-10-01",
+  "to": "2026-11-30",
   "count": 61,
   "records": [
-    {
-      "date": "2026-09-30",
-      "data": {
-        "total_jumps": 411708,
-        "total_installs": 15502,
-        "installs_by_browser": {
-          "chromium": 15277,
-          "firefox": 225
-        },
-        "jumps_by_browser": {
-          "chromium": 410399,
-          "firefox": 1309
-        },
-        "installs_by_version": {
-          "1.0.8": 100,
-          "1.0.9": 7043,
-          "1.1.0": 7630
-        },
-        "jumps_by_version": {
-          "1.0.8": 132,
-          "1.0.9": 11380,
-          "1.1.0": 399355
-        },
-        "last_updated": "2026-09-29T20:35:14.988Z"
-      }
-    },
     {
       "date": "2026-10-01",
       "data": {
@@ -2597,6 +2571,80 @@
           }
         },
         "last_updated": "2026-11-28T21:49:17.839Z"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "data": {
+        "total_jumps": 1149918,
+        "total_installs": 56914,
+        "installs_by_browser": {
+          "chromium": 56063,
+          "firefox": 851
+        },
+        "jumps_by_browser": {
+          "chromium": 1145577,
+          "firefox": 4341
+        },
+        "installs_by_version": {
+          "1.0.8": 100,
+          "1.0.9": 7289,
+          "1.1.0": 12050,
+          "1.1.1": 36703,
+          "1.2.0": 5,
+          "0.3.1": 4,
+          "0.4.0": 34,
+          "2.0.0": 0
+        },
+        "jumps_by_version": {
+          "1.0.8": 132,
+          "1.0.9": 11861,
+          "1.1.0": 404522,
+          "1.1.1": 732477,
+          "1.2.0": 15,
+          "0.3.1": 3,
+          "0.4.0": 19,
+          "2.0.0": 48
+        },
+        "installs_by_source": {
+          "extension": 56876,
+          "userscript": 38
+        },
+        "jumps_by_source": {
+          "extension": 1149896,
+          "userscript": 22
+        },
+        "installs_by_source_version": {
+          "extension": {
+            "1.0.8": 100,
+            "1.0.9": 7289,
+            "1.1.0": 12050,
+            "1.1.1": 36703,
+            "1.2.0": 5,
+            "unknown": 729,
+            "2.0.0": 0
+          },
+          "userscript": {
+            "0.3.1": 4,
+            "0.4.0": 34
+          }
+        },
+        "jumps_by_source_version": {
+          "extension": {
+            "1.0.8": 132,
+            "1.0.9": 11861,
+            "1.1.0": 404522,
+            "1.1.1": 732477,
+            "1.2.0": 15,
+            "unknown": 841,
+            "2.0.0": 48
+          },
+          "userscript": {
+            "0.3.1": 3,
+            "0.4.0": 19
+          }
+        },
+        "last_updated": "2026-11-29T21:44:17.498Z"
       }
     }
   ]
